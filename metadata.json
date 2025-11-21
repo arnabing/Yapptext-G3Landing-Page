@@ -1,0 +1,7 @@
+{
+  "name": "YappText",
+  "description": "Next-generation AI speech-to-text platform combining speed, accuracy, and deep insights.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
